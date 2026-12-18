@@ -92,6 +92,20 @@ The UML diagram represents the system structure, class relationships, inheritanc
 
 ---
 
+---
+
+## 📸 Application Screenshots | Capturas del programa
+
+Screenshots of the vehicle rental management system running in a console environment.
+
+Capturas del sistema de gestión de alquiler de vehículos en funcionamiento.
+
+![Application Screenshot 1](3e2a2b0d-c40e-4f58-87cf-d8688d9f96c4.jpg)
+
+![Application Screenshot 2](7db2ceb1-b5ae-4677-b63a-b442c7f58e66.jpg)
+
+---
+
 ## ⚙️ Installation and Execution
 
 ### Requirements
