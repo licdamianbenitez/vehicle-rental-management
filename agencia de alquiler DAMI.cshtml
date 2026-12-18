@@ -1,0 +1,13 @@
+﻿using System;
+namespace AgenciaAlquiler
+{
+    // Excepcion propia solicitada en el trabajo integrador.
+    // Se utiliza cuando un vehiculo ya esta alquilado.
+    public class VehiculoNoDisponibleException : Exception
+    {
+        public VehiculoNoDisponibleException()
+            : base("Vehículo no disponible")
+        {
+        }
+    }
+}
